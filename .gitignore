@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.pyc
+*.vvp
+*.vcd
+*.log
+*.jou
+*.bit
+*.xpr
+.Xil/
+.DS_Store
